@@ -12,5 +12,7 @@ namespace Cimpan_Laura_lab2.Models
         [Display(Name = "Last Name")]
         public string LastName { get; set; }
         public ICollection<Book>? Books { get; set; }
+        [Display(Name = "Author Name")]
+        public string FullName => $"{FirstName} {LastName}";
     }
 }
